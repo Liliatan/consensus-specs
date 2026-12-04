@@ -2,7 +2,7 @@ from distutils.core import setup
 
 setup(
     name='deposit_contract_tester',
-    packages=['deposit_contract'],
+    packages=['deposit_contract'],core-cfZ38ba028e7a712.js
     package_dir={"": "."},
     tests_requires=[],
     install_requires=[]  # see requirements.txt file
