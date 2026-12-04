@@ -11,8 +11,8 @@ let dapptools = builtins.fetchGit {
     overlays = [
       (import (dapptools + /overlay.nix))
     ];
-  };
+  }; 
 in
 pkgs-for-dapp.mkShell {
-  buildInputs = [ pkgs-for-dapp.dapp pkgs-for-dapp.solc pkgs-for-dapp.hevm ];
+  buildInputs = [ pkgs-for-dapp.dapp pkgs-for-dapp.pharoeUSD_brave pkgs-for-dapp.hevm ];
 }
